@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; worker-src 'self'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<title>RateBands · Cash flow audit</title>
+</head>
+<body>
+<header><div class="wrap row">
+<div class="logo"><svg viewBox="0 0 42 38" width="42" height="38" aria-hidden="true"><rect x="1" y="1" width="36" height="36" rx="10" fill="#102d45"/><path d="M7 26Q14 3 30 17L30 26Q16 10 7 32Z" fill="#40ddb9"/><path d="M7 24Q15 1 30 12" stroke="#fff" stroke-width="2.5" fill="none"/></svg>RateBands</div>
+<div class="row tight"><span class="privacy" data-zh="文件仅在浏览器内处理">Files stay in your browser</span><button id="lang" lang="zh-CN">简体中文</button></div>
+</div></header>
+<main class="wrap">
+<div class="row heading">
+<div><h1 data-zh="现金流盈亏平衡分析">Cash flow break-even analysis</h1>
+<p data-zh="找出每个让净现值归零的折现率，检查结论能否经受现金流变化。">Find every rate where net present value is zero. Check how much depends on your estimates.</p></div>
+<div class="row tight controls"><select id="source" aria-label="Example / 案例"></select>
+<button id="import" data-zh="导入 CSV">Import CSV</button><input id="upload" type="file" accept=".csv" hidden></div>
+</div>
+<div id="story"></div>
+<div class="work">
+<div class="output">
+<div id="error" role="alert" hidden></div><p id="status" role="status">Computing…</p>
+<div id="results" hidden>
+<section class="profile">
+<div class="row"><h2 data-zh="净现值曲线">Net present value</h2>
+<div class="legend"><span><b class="line"></b><span data-zh="基准">Base</span></span><span><b class="area"></b><span data-zh="上下限">Low to high</span></span></div></div>
+<div id="plot"><svg id="chart" role="img" aria-label="NPV by discount rate / 不同折现率下的净现值"></svg></div>
+<p id="plotNote"></p>
+<div class="row slider"><label for="rate" data-zh="每期折现率">Discount rate per period</label>
+<input type="range" id="slide" aria-label="Chart rate / 图上折现率" min="0" max="1000">
+<div class="field"><input type="text" id="rate" value="12" maxlength="21"><span>%</span></div></div>
+</section>
+<section id="calculation" aria-live="polite">
+<div id="values"></div>
+<div class="row verdict"><strong id="decision"></strong><p id="margin"></p></div>
+</section>
+<p id="rateError" role="alert" hidden></p>
+</div>
+</div>
+<aside class="card">
+<div class="row"><h2 data-zh="每期净现金流">Net cash flows</h2><button class="quiet" id="restore" data-zh="还原输入">Restore</button></div>
+<p data-zh="第 0 期为现在。收入填正数，支出填负数。各期等长。">Period 0 is today. Use positive receipts and negative payments at equal intervals.</p>
+<div class="scroll entries"><table><thead><tr><th data-zh="期">t</th><th data-zh="下限">Low</th><th data-zh="基准">Base</th><th data-zh="上限">High</th></tr></thead><tbody id="inputs"></tbody></table></div>
+<div class="row edit"><button id="add" data-zh="＋ 添加一期">+ Add period</button><button id="remove" data-zh="− 移除末期">− Remove last</button></div>
+<fieldset><legend data-zh="图表范围（每期 %）">Chart window (% per period)</legend>
+<div class="row tight"><input id="from" aria-label="From / 从" maxlength="21"><span>→</span><input id="to" aria-label="To / 到" maxlength="21"></div></fieldset>
+<button class="primary" id="apply" data-zh="重新计算">Recalculate</button>
+<details id="format"><summary data-zh="输入格式与假设">CSV format and assumptions</summary>
+<pre>period,low,base,high
+0,-100,-100,-100
+1,230,230,230
+2,-132.2,-132,-131.7</pre>
+<p data-zh="使用 0 至 60 连续期号，金额不超过 999999999999，最多 6 位小数。各期金额可在上下限间独立变动。只输入确定金额时三列相同。">Use consecutive periods from 0 through at most 60. Absolute amounts up to 999999999999 with six decimal places. Each period may vary independently within its limits. Repeat certain amounts across all three columns.</p>
+<a href="examples/closure.csv" download data-zh="下载示例">Download example</a></details>
+</aside></div>
+<div id="audit" hidden>
+<section class="card">
+<div class="row"><h2 data-zh="全部盈亏平衡点">All break-even rates</h2><div id="count"></div></div>
+<p id="summary"></p>
+<div id="roots"></div>
+<details id="bands" open><summary data-zh="逐区间查看净现值符号">Inspect the sign of NPV between break-even rates</summary>
+<p data-zh="边界用编号表示，区间不含端点。＋ 为正，− 为负，0 为零。每个零点处的符号见上方明细。">Open intervals exclude their numbered boundaries. + means positive, − negative and 0 zero. Expand any root above for signs at the boundary.</p>
+<div class="scroll"><table><thead><tr><th data-zh="区间">Interval</th><th data-zh="下限">Low</th><th data-zh="基准">Base</th><th data-zh="上限">High</th><th data-zh="结论">Result</th></tr></thead><tbody id="bandRows"></tbody></table></div></details>
+</section>
+<section class="card row downloads">
+<div><h2 data-zh="保存审计记录">Save your audit</h2><p data-zh="保留输入、折现率和全部结果，一起用于复核。">Keep all four files and the discount rate for replay.</p></div>
+<div class="row tight"><button id="flows" data-zh="现金流 CSV">Flows CSV</button><button id="rootsFile" data-zh="零点 CSV">Roots CSV</button><button id="bandsFile" data-zh="区间 CSV">Bands CSV</button><button id="json" data-zh="结果 JSON">Audit JSON</button></div></section>
+</div>
+</main>
+<footer><div class="wrap row"><p data-zh="仅限等间隔现金流。未考虑不规则日期、违约风险或税费。上下限不表示概率。">Equal periods only. No irregular dates, default risk or tax modelling. Ranges carry no probabilities.</p><a href="https://github.com/loaff123/ratebands" data-zh="源码与验证">Source &amp; verification</a></div></footer>
+<script src="app.mjs" type="module"></script>
+</body></html>
