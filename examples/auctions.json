@@ -1,0 +1,83 @@
+[
+  {
+    "id": "T10-20241105",
+    "issue": "2024-11-15",
+    "maturity": "2034-11-15",
+    "coupon": "4.25",
+    "price": "99.220075",
+    "yield": "4.347",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20241105_2.pdf"
+  },
+  {
+    "id": "T3-20241104",
+    "issue": "2024-11-15",
+    "maturity": "2027-11-15",
+    "coupon": "4.125",
+    "price": "99.924574",
+    "yield": "4.152",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20241104_3.pdf"
+  },
+  {
+    "id": "T30-20241106",
+    "issue": "2024-11-15",
+    "maturity": "2054-11-15",
+    "coupon": "4.5",
+    "price": "98.253773",
+    "yield": "4.608",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20241106_2.pdf"
+  },
+  {
+    "id": "T2-20240723",
+    "issue": "2024-07-31",
+    "maturity": "2026-07-31",
+    "coupon": "4.375",
+    "price": "99.888261",
+    "yield": "4.434",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240723_2.pdf"
+  },
+  {
+    "id": "T5-20240724",
+    "issue": "2024-07-31",
+    "maturity": "2029-07-31",
+    "coupon": "4",
+    "price": "99.458270",
+    "yield": "4.121",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240724_3.pdf"
+  },
+  {
+    "id": "T7-20240725",
+    "issue": "2024-07-31",
+    "maturity": "2031-07-31",
+    "coupon": "4.125",
+    "price": "99.777306",
+    "yield": "4.162",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2024/R_20240725_3.pdf"
+  },
+  {
+    "id": "T2-20220124",
+    "issue": "2022-01-31",
+    "maturity": "2024-01-31",
+    "coupon": "0.875",
+    "price": "99.772818",
+    "yield": "0.990",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2022/R_20220124_3.pdf"
+  },
+  {
+    "id": "T10-20200512",
+    "issue": "2020-05-15",
+    "maturity": "2030-05-15",
+    "coupon": "0.625",
+    "price": "99.276869",
+    "yield": "0.700",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2020/R_20200512_3.pdf"
+  },
+  {
+    "id": "T30-20200513",
+    "issue": "2020-05-15",
+    "maturity": "2050-05-15",
+    "coupon": "1.25",
+    "price": "97.734134",
+    "yield": "1.342",
+    "url": "https://www.treasurydirect.gov/instit/annceresult/press/preanre/2020/R_20200513_3.pdf"
+  }
+]

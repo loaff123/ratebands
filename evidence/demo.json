@@ -1,0 +1,30 @@
+{
+  "periods": 20,
+  "distinctRates": [
+    1,
+    1,
+    1
+  ],
+  "basePercent": [
+    "2.173499989577"
+  ],
+  "percent": "2",
+  "npv": [
+    "2.823854",
+    "2.823854",
+    "2.823854"
+  ],
+  "npvSigns": [
+    1,
+    1,
+    1
+  ],
+  "finalMargin": [
+    "4.196099",
+    "4.196099",
+    "4.196099"
+  ],
+  "auction": "T10-20241105",
+  "nominalAnnualPercent": "4.34699998",
+  "publishedAnnualPercent": "4.347"
+}

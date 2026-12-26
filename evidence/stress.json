@@ -1,0 +1,45 @@
+{
+  "seed": 402816,
+  "node": "v24.22.3",
+  "platform": "linux",
+  "arch": "x64",
+  "trials": [
+    {
+      "ms": 286.819,
+      "events": 9,
+      "steps": 513
+    },
+    {
+      "ms": 206.035,
+      "events": 3,
+      "steps": 183
+    },
+    {
+      "ms": 255.455,
+      "events": 6,
+      "steps": 345
+    },
+    {
+      "ms": 316.609,
+      "events": 9,
+      "steps": 522
+    },
+    {
+      "ms": 243.006,
+      "events": 0,
+      "steps": 0
+    },
+    {
+      "ms": 310.618,
+      "events": 6,
+      "steps": 357
+    },
+    {
+      "ms": 303.248,
+      "events": 3,
+      "steps": 177
+    }
+  ],
+  "medianMs": 286.819,
+  "peakKiB": 74884
+}

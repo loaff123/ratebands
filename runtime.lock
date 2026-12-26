@@ -1,0 +1,3 @@
+Node.js 24.22.3, built-ins only
+CPython 3.12.14 for optional verification, conversion and packaging
+Chromium 156.0.8078.79 for browser checks using Playwright

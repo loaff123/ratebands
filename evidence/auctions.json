@@ -1,0 +1,91 @@
+{
+  "cases": 9,
+  "precision_digits": 60,
+  "bisections": 150,
+  "corruption_checks": 5,
+  "tolerance_pp": "0.001",
+  "max_absolute_error_pp": "0.000000159325301",
+  "results": [
+    {
+      "id": "T10-20241105",
+      "periods": 20,
+      "semiannual_coupon": "2.125",
+      "published_pct": "4.347",
+      "recovered_pct": "4.346999979153181",
+      "absolute_error_pp": "0.000000020846819",
+      "repriced_per_100": "99.220075"
+    },
+    {
+      "id": "T3-20241104",
+      "periods": 6,
+      "semiannual_coupon": "2.0625",
+      "published_pct": "4.152",
+      "recovered_pct": "4.152000089988135",
+      "absolute_error_pp": "0.000000089988135",
+      "repriced_per_100": "99.924574"
+    },
+    {
+      "id": "T30-20241106",
+      "periods": 60,
+      "semiannual_coupon": "2.25",
+      "published_pct": "4.608",
+      "recovered_pct": "4.607999981270412",
+      "absolute_error_pp": "0.000000018729588",
+      "repriced_per_100": "98.253773"
+    },
+    {
+      "id": "T2-20240723",
+      "periods": 4,
+      "semiannual_coupon": "2.1875",
+      "published_pct": "4.434",
+      "recovered_pct": "4.434000012902235",
+      "absolute_error_pp": "0.000000012902235",
+      "repriced_per_100": "99.888261"
+    },
+    {
+      "id": "T5-20240724",
+      "periods": 10,
+      "semiannual_coupon": "2",
+      "published_pct": "4.121",
+      "recovered_pct": "4.120999961758269",
+      "absolute_error_pp": "0.000000038241731",
+      "repriced_per_100": "99.458270"
+    },
+    {
+      "id": "T7-20240725",
+      "periods": 14,
+      "semiannual_coupon": "2.0625",
+      "published_pct": "4.162",
+      "recovered_pct": "4.161999980024888",
+      "absolute_error_pp": "0.000000019975112",
+      "repriced_per_100": "99.777306"
+    },
+    {
+      "id": "T2-20220124",
+      "periods": 4,
+      "semiannual_coupon": "0.4375",
+      "published_pct": "0.990",
+      "recovered_pct": "0.990000159325301",
+      "absolute_error_pp": "0.000000159325301",
+      "repriced_per_100": "99.772818"
+    },
+    {
+      "id": "T10-20200512",
+      "periods": 20,
+      "semiannual_coupon": "0.3125",
+      "published_pct": "0.700",
+      "recovered_pct": "0.700000006657242",
+      "absolute_error_pp": "0.000000006657242",
+      "repriced_per_100": "99.276869"
+    },
+    {
+      "id": "T30-20200513",
+      "periods": 60,
+      "semiannual_coupon": "0.625",
+      "published_pct": "1.342",
+      "recovered_pct": "1.342000004746770",
+      "absolute_error_pp": "0.000000004746770",
+      "repriced_per_100": "97.734134"
+    }
+  ]
+}

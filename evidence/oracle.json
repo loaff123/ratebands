@@ -1,0 +1,25 @@
+{
+  "seed": 924317,
+  "panels": 633,
+  "independent_counts": {
+    "events": 1502,
+    "zero_curves": 11,
+    "open_bands": 2135,
+    "corner_bands": 1429,
+    "corners": 108399,
+    "curve_roots": 1992,
+    "repeated": 354,
+    "even": 186,
+    "negative_rate": 877,
+    "zero_rate": 102,
+    "point_checks": 1502
+  },
+  "cases": {
+    "edge": 23,
+    "quadratic": 125,
+    "factored": 96,
+    "bounded": 384,
+    "dense": 5
+  },
+  "corruptions_rejected": 20
+}
