@@ -1,5 +1,7 @@
 # RateBands
 
+[Open the live calculator · 在线体验](https://loaff123.github.io/ratebands/)
+
 Pay 100 today, receive 230 next period and spend 132 on closure. Both 10% and 20% give zero net present value. A calculation that stops at the first internal rate of return (IRR) misses where the project turns negative again.
 
 RateBands finds all distinct break-even rates for equally spaced cash flows and shows how the answer changes when the amounts are uncertain. The browser and command line use the same integer solver. No account, network data or runtime packages are needed for the calculation.
